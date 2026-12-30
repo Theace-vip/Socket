@@ -1,0 +1,20 @@
+# NetBeans
+build/
+dist/
+nbproject/private/
+
+# IDE khác
+.idea/
+*.iml
+.vscode/
+
+# Freebuff Desktop (không đưa lên git)
+.freebuff/
+
+# Tài liệu tham khảo và tập tin tải về khi chạy thử
+*.pdf
+downloads/
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
